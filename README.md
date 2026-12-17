@@ -50,9 +50,10 @@ Interested in offensive security, vulnerability research, automation, applicatio
 
 ## Contacts
 
-> <i class="fa-solid fa-envelope"></i> anticivil@proton.me
-> <i class="fa-brands fa-discord"></i> coagulei
-> <i class="fa-brands fa-telegram"></i> t.me/brecacivil
+> > <i class="fa-brands fa-discord"></i> coagulei
+> >  <i class="fa-brands fa-telegram"></i> t.me/brecacivil
+> >
+<i class="fa-solid fa-envelope"></i> anticivil@proton.me
 
 <p align="center">
   <a href="https://github.com/ghosthand">GitHub</a>
