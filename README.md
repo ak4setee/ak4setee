@@ -1,59 +1,73 @@
- <div align="center">
-
+<p align="center">
 # ghosthand
+ 
+<p align="center">
+  Cybersecurity enthusiast | Black Hat Research | Red Team | Software Developer
+</p>
 
-**Cybersecurity | Red Team | Software Developer**
-
-*Em busca do aperfeiçoamento de softwares*
-
-![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=white)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/BLACK%20HAT-090909?style=for-the-badge&logo=hackthebox&logoColor=red" alt="Black Hat" />
+  <img src="https://img.shields.io/badge/RED%20TEAM-090909?style=for-the-badge&logo=kalilinux&logoColor=red" alt="Red Team" />
+  <img src="https://img.shields.io/badge/CYBERSECURITY-090909?style=for-the-badge&logo=proton&logoColor=white" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/DEVELOPMENT-090909?style=for-the-badge&logo=visualstudiocode&logoColor=blue" alt="Development" />
+</p>
 
 ---
 
-## Sobre mim
+## About
 
-Estudante e entusiasta de tecnologia, com interesse em segurança da informação, desenvolvimento de software e análise de vulnerabilidades.
+Developer focused on cybersecurity, hacking, software development and digital experiences.
 
-Busco entender como sistemas funcionam, identificar possíveis falhas e desenvolver soluções melhores.
+Interested in offensive security, vulnerability research, automation, application development and understanding how systems work beneath the surface.
 
-## Competências técnicas
+## Technical Arsenal
 
-**Linguagens e tecnologias**
-- Python
-- JavaScript
-- Node.js
-- HTML5
+### Languages & Technologies
 
-**Segurança da informação**
-- Análise estática de código
-- Pesquisa de vulnerabilidades
-- Fundamentos de Red Team
-- Análise de dependências e projetos
+<p>
+  <img src="https://img.shields.io/badge/Python-090909?style=for-the-badge&logo=python&logoColor=yellow" alt="Python" />
+  <img src="https://img.shields.io/badge/Node.js-090909?style=for-the-badge&logo=nodedotjs&logoColor=green" alt="Node.js" />
+  <img src="https://img.shields.io/badge/JavaScript-090909?style=for-the-badge&logo=javascript&logoColor=yellow" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-090909?style=for-the-badge&logo=html5&logoColor=orange" alt="HTML5" />
+</p>
 
-**Desenvolvimento**
-- Automação
-- Desenvolvimento de ferramentas
-- Análise e depuração de código
+### Cybersecurity
 
-## Princípios de trabalho
+- Black Hat culture and research
+- Red Team operations
+- Offensive security
+- Vulnerability research
+- Static code analysis
+- Security testing in authorized environments
 
-> Understand before executing.
->
-> Analyze before trusting.
->
-> Security through knowledge.
+### Development
 
-## Contato
+- Web applications
+- Landing pages
+- Backend development
+- Automation scripts
+- API integrations
+- Custom tools and utilities
 
-- **GitHub:** [@ak4setee](https://github.com/ak4setee)
+---
 
-<div align="center">
+## Contacts
 
-*Read → Understand → Break → Improve*
+<p align="center">
+  <a href="https://discord.com/users/1100991380253327464">
+    <img src="https://img.shields.io/badge/Discord-coagulei-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://t.me/brecacivil">
+    <img src="https://img.shields.io/badge/Telegram-brecacivil-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="mailto:anticivil@proton.me">
+    <img src="https://img.shields.io/badge/Proton_Mail-anticivil-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/ak4setee">
+    <img src="https://img.shields.io/badge/GitHub-ak4setee-090909?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-</div>
+<p align="center">
+  <i>Read → Understand → Break</i>
+</p>
