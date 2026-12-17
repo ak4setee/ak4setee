@@ -1,74 +1,59 @@
+ <div align="center">
 
 # ghosthand
 
-<p align="center">
-  Cybersecurity enthusiast | Black Hat Research | Red Team | Software Developer
-</p>
+**Cybersecurity | Red Team | Software Developer**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/BLACK%20HAT-090909?style=for-the-badge&logo=hackthebox&logoColor=red" alt="Black Hat" />
-  <img src="https://img.shields.io/badge/RED%20TEAM-090909?style=for-the-badge&logo=kalilinux&logoColor=red" alt="Red Team" />
-  <img src="https://img.shields.io/badge/CYBERSECURITY-090909?style=for-the-badge&logo=proton&logoColor=white" alt="Cybersecurity" />
-  <img src="https://img.shields.io/badge/DEVELOPMENT-090909?style=for-the-badge&logo=visualstudiocode&logoColor=blue" alt="Development" />
-</p>
+*Em busca da aperfeiçoamento de softwares*
 
----
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=white)
 
-## About
-
-Developer focused on cybersecurity, hacking, software development and digital experiences.
-
-Interested in offensive security, vulnerability research, automation, application development and understanding how systems work beneath the surface.
-
-## Technical Arsenal
-
-### Languages & Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/Python-090909?style=for-the-badge&logo=python&logoColor=yellow" alt="Python" />
-  <img src="https://img.shields.io/badge/Node.js-090909?style=for-the-badge&logo=nodedotjs&logoColor=green" alt="Node.js" />
-  <img src="https://img.shields.io/badge/JavaScript-090909?style=for-the-badge&logo=javascript&logoColor=yellow" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-090909?style=for-the-badge&logo=html5&logoColor=orange" alt="HTML5" />
-</p>
-
-### Cybersecurity
-
-- Black Hat culture and research
-- Red Team operations
-- Offensive security
-- Vulnerability research
-- Static code analysis
-- Security testing in authorized environments
-
-### Development
-
-- Web applications
-- Landing pages
-- Backend development
-- Automation scripts
-- API integrations
-- Custom tools and utilities
+</div>
 
 ---
 
-## Contacts
+## Sobre mim
 
-<p align="center">
-  <a href="https://discord.com/users/1100991380253327464">
-    <img src="https://img.shields.io/badge/Discord-coagulei-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <a href="https://t.me/brecacivil">
-    <img src="https://img.shields.io/badge/Telegram-brecacivil-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-  <a href="mailto:anticivil@proton.me">
-    <img src="https://img.shields.io/badge/Proton_Mail-anticivil-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/ak4setee">
-    <img src="https://img.shields.io/badge/GitHub-ak4setee-090909?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+Estudante e entusiasta de tecnologia, com interesse em segurança da informação, desenvolvimento de software e análise de vulnerabilidades.
 
-<p align="center">
-  <i>Read → Understand → Break</i>
-</p>
+Busco entender como sistemas funcionam, identificar possíveis falhas e desenvolver soluções melhores.
 
+## Competências técnicas
+
+**Linguagens e tecnologias**
+- Python
+- JavaScript
+- Node.js
+- HTML5
+
+**Segurança da informação**
+- Análise estática de código
+- Pesquisa de vulnerabilidades
+- Fundamentos de Red Team
+- Análise de dependências e projetos
+
+**Desenvolvimento**
+- Automação
+- Desenvolvimento de ferramentas
+- Análise e depuração de código
+
+## Princípios de trabalho
+
+> Understand before executing.
+>
+> Analyze before trusting.
+>
+> Security through knowledge.
+
+## Contato
+
+- **GitHub:** [@ak4setee](https://github.com/ak4setee)
+
+<div align="center">
+
+*Read → Understand → Break → Improve*
+
+</div>
