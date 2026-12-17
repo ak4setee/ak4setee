@@ -1,77 +1,63 @@
 # ghosthand
 
 <p align="center">
-  Desenvolvedor focado em hacking, desenvolvimento de aplicações web e criação de landing pages. Explorando segurança, automação e engenharia de software.
+  Cybersecurity enthusiast | Black Hat Research | Red Team | Software Developer
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Cybersecurity-111827?style=for-the-badge&logo=hackthebox&logoColor=22c55e" />
-  <img src="https://img.shields.io/badge/Web%20Development-111827?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Automation-111827?style=for-the-badge&logo=python&logoColor=yellow" />
-  <img src="https://img.shields.io/badge/Red%20Team-111827?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/BLACK%20HAT-090909?style=for-the-badge&logo=hackthebox&logoColor=red" />
+  <img src="https://img.shields.io/badge/RED%20TEAM-090909?style=for-the-badge&logo=kalilinux&logoColor=red" />
+  <img src="https://img.shields.io/badge/CYBERSECURITY-090909?style=for-the-badge&logo=proton&logoColor=white" />
+  <img src="https://img.shields.io/badge/DEVELOPMENT-090909?style=for-the-badge&logo=visualstudiocode&logoColor=blue" />
 </p>
 
 ---
 
-## Perfil
+## About
 
-Desenvolvedor interessado em tecnologia, hacking e segurança da informação. Focado na criação de aplicações, landing pages e ferramentas digitais, explorando também automação, análise de vulnerabilidades e testes de segurança.
+Developer focused on cybersecurity, hacking, software development and digital experiences.
 
-Busco desenvolver soluções funcionais, eficientes e bem estruturadas, combinando programação, criatividade e conhecimento técnico.
+Interested in offensive security, vulnerability research, automation, application development and understanding how systems work beneath the surface.
 
-## Competências técnicas
+## Technical Arsenal
 
-### Linguagens e tecnologias
+### Languages & Technologies
 
 <p>
-  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB" />
-  <img src="https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=339933" />
-  <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26" />
+  <img src="https://img.shields.io/badge/Python-090909?style=for-the-badge&logo=python&logoColor=yellow" />
+  <img src="https://img.shields.io/badge/Node.js-090909?style=for-the-badge&logo=nodedotjs&logoColor=green" />
+  <img src="https://img.shields.io/badge/JavaScript-090909?style=for-the-badge&logo=javascript&logoColor=yellow" />
+  <img src="https://img.shields.io/badge/HTML5-090909?style=for-the-badge&logo=html5&logoColor=orange" />
 </p>
 
-### Desenvolvimento
+### Cybersecurity
 
-- Desenvolvimento de aplicações web
-- Criação de landing pages modernas e responsivas
-- Desenvolvimento de ferramentas e scripts
-- Automação de processos e tarefas
-- Integração com APIs e serviços externos
-- Estruturação de projetos e funcionalidades
+- Black Hat culture and research
+- Red Team operations
+- Offensive security
+- Vulnerability research
+- Static code analysis
+- Security testing in authorized environments
 
-### Cybersecurity & Hacking
+### Development
 
-- Fundamentos de Red Team e segurança ofensiva
-- Análise de vulnerabilidades
-- Testes de segurança em ambientes autorizados
-- Análise estática de código
-- Identificação e correção de falhas
-- Estudo de técnicas de exploração e defesa
+- Web applications
+- Landing pages
+- Backend development
+- Automation scripts
+- API integrations
+- Custom tools and utilities
 
-### Automação e ferramentas
+## Mindset
 
-- Scripts com Python e JavaScript
-- Automação utilizando Node.js
-- Desenvolvimento de ferramentas próprias
-- Análise e manipulação de dados
-- Depuração e resolução de problemas
-
-## Filosofia
-
-> Understand the system. Find the weakness. Build something better.
-
-## Objetivos
-
-- Aprofundar conhecimentos em cybersecurity.
-- Desenvolver ferramentas e aplicações próprias.
-- Aprimorar habilidades em engenharia de software.
-- Estudar técnicas de segurança ofensiva e defensiva.
-- Construir projetos cada vez mais completos.
+> Think like an attacker. Understand like an engineer. Build like a developer.
 
 ---
 
 <p align="center">
-  <i>ghosthand — Build. Break. Understand. Improve.</i>
+  <code>ghosthand@root:~$ whoami</code>
+  <br/>
+  <i>Beyond the surface.</i>
 </p>
 
 <p align="center">
