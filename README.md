@@ -1,5 +1,4 @@
-<p align="center">
-# ghosthand
+ # ghosthand
  
 <p align="center">
   Cybersecurity enthusiast | Black Hat Research | Red Team | Software Developer
