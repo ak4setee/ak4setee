@@ -50,10 +50,9 @@ Interested in offensive security, vulnerability research, automation, applicatio
 
 ## Contacts
 
-> > <i class="fa-brands fa-discord"></i> coagulei
-> >  <i class="fa-brands fa-telegram"></i> t.me/brecacivil
-> >
-<i class="fa-solid fa-envelope"></i> anticivil@proton.me
+## Contact
+
+\<p align="center">   \<a href="[https://discord.com/users/SEU_ID_DISCORD](https://discord.com/users/SEU_ID_DISCORD)">     \<img src="[https://img.shields.io/badge/Discord-coagulei-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-coagulei-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" alt="Discord" />   \</a>   \<a href="[https://t.me/brecacivil](https://t.me/brecacivil)">     \<img src="[https://img.shields.io/badge/Telegram-brecacivil-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-brecacivil-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" alt="Telegram" />   \</a>   \<a href="mailto\:anticivil\@proton.me">     \<img src="[https://img.shields.io/badge/Proton%20Mail-anticivil-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white](https://img.shields.io/badge/Proton%20Mail-anticivil-6D4AFF?style=for-the-badge\&logo=protonmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://github.com/ghosthand](https://github.com/ghosthand)">     \<img src="[https://img.shields.io/badge/GitHub-ghosthand-090909?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-ghosthand-090909?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
 
 <p align="center">
   <a href="https://github.com/ghosthand">GitHub</a>
