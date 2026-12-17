@@ -48,17 +48,11 @@ Interested in offensive security, vulnerability research, automation, applicatio
 - API integrations
 - Custom tools and utilities
 
-## Mindset
+## Contacts
 
-> Think like an attacker. Understand like an engineer. Build like a developer.
-
----
-
-<p align="center">
-  <code>ghosthand@root:~$ whoami</code>
-  <br/>
-  <i>Beyond the surface.</i>
-</p>
+> <i class="fa-solid fa-envelope"></i> anticivil@proton.me
+> <i class="fa-brands fa-discord"></i> coagulei
+> <i class="fa-brands fa-telegram"></i> t.me/brecacivil
 
 <p align="center">
   <a href="https://github.com/ghosthand">GitHub</a>
