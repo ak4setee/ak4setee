@@ -4,7 +4,7 @@
 
 **Cybersecurity | Red Team | Software Developer**
 
-*Em busca da aperfeiçoamento de softwares*
+*Em busca do aperfeiçoamento de softwares*
 
 ![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white)
